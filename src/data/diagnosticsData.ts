@@ -1,3 +1,12 @@
+import heroInteriorImg from '../assets/images/hero_indian_diagnostics_interior_1795597702482.jpg';
+import labSpecialistImg from '../assets/images/indian_lab_specialist_sample_1795597703199.jpg';
+import ultrasoundSuiteImg from '../assets/images/indian_ultrasound_examination_1795597711918.jpg';
+import xraySuiteImg from '../assets/images/indian_xray_imaging_suite_1795597707439.jpg';
+import cardiacSuiteImg from '../assets/images/indian_cardiac_ecg_tmt_1795597707317.jpg';
+import doctorConsultationImg from '../assets/images/indian_doctor_consultation_1795597714838.jpg';
+import wellnessLoungeImg from '../assets/images/indian_preventive_health_wellness_1795597715515.jpg';
+import collectionSuiteImg from '../assets/images/indian_blood_collection_lounge_1795597717099.jpg';
+
 export type RoutePath =
   | '/'
   | '/about'
@@ -21,35 +30,35 @@ export type RoutePath =
 
 export const SITE_IMAGES = {
   heroInterior: {
-    src: '/src/assets/images/hero_indian_diagnostics_interior_1795597702482.jpg',
+    src: heroInteriorImg,
     alt: 'Sunlit reception and architectural arches inside Svara Diagnostics with a clinical coordinator welcoming an Indian patient',
   },
   labSpecialist: {
-    src: '/src/assets/images/indian_lab_specialist_sample_1795597703199.jpg',
+    src: labSpecialistImg,
     alt: 'Indian clinical pathologist carefully preparing a blood sample tube at an automated laboratory analyser',
   },
   ultrasoundSuite: {
-    src: '/src/assets/images/indian_ultrasound_examination_1795597711918.jpg',
+    src: ultrasoundSuiteImg,
     alt: 'Indian radiologist preparing an ultrasound examination beside a diagnostic console in a calm, naturally lit suite',
   },
   xraySuite: {
-    src: '/src/assets/images/indian_xray_imaging_suite_1795597707439.jpg',
+    src: xraySuiteImg,
     alt: 'Indian radiology technologist reviewing a digital chest radiograph at a workstation in a modern X-Ray suite',
   },
   cardiacSuite: {
-    src: '/src/assets/images/indian_cardiac_ecg_tmt_1795597707317.jpg',
+    src: cardiacSuiteImg,
     alt: 'Cardiac diagnostics suite featuring a 12-lead ECG unit and clinical stress-test treadmill with cardiac waveform display',
   },
   doctorConsultation: {
-    src: '/src/assets/images/indian_doctor_consultation_1795597714838.jpg',
+    src: doctorConsultationImg,
     alt: 'Indian physician calmly reviewing a printed diagnostic report with a patient across an oak desk in a sunlit studio',
   },
   wellnessLounge: {
-    src: '/src/assets/images/indian_preventive_health_wellness_1795597715515.jpg',
+    src: wellnessLoungeImg,
     alt: 'Indian family relaxing comfortably in the sunlit botanical waiting lounge of Svara Diagnostics',
   },
   collectionSuite: {
-    src: '/src/assets/images/indian_blood_collection_lounge_1795597717099.jpg',
+    src: collectionSuiteImg,
     alt: 'Private blood sample collection suite with an ergonomic phlebotomy chair and sterile sample tubes',
   },
 } as const;
