@@ -1,0 +1,6 @@
+{
+  "name": "Svara Diagnostics",
+  "description": "A contemporary Indian diagnostic centre uniting clinical precision with welcoming patient care across Blood Labs, Ultrasound, X-Ray, ECG, TMT, Preventive Health Packages, and Doctor Consultation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

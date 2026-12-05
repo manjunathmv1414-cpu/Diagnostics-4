@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  --color-blush: #EFC7C2;
+  --color-botanical: #52796F;
+  --color-botanical-dark: #26332F;
+  --color-botanical-deep: #35524B;
+  --color-dusty-rose: #BF9B9D;
+  --color-aqua: #A1DCE3;
+  --color-ivory: #F3F1CE;
+  --color-ivory-soft: #FAF8EC;
+  --color-pale-green: #DCE7E0;
+  --color-light-rose: #F8E9E6;
+  --color-muted-grey: #58635E;
+
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: #26332F;
+    background-color: #FAF8EC;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #52796F;
+    outline-offset: 2px;
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes ecgDraw {
+  0% {
+    stroke-dashoffset: 1200;
+    opacity: 0.7;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0.85;
+  }
+}
+
+@keyframes gentleFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-ecg-trace {
+  stroke-dasharray: 1200;
+  animation: ecgDraw 6s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+.animate-gentle-float {
+  animation: gentleFloat 6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-ecg-trace,
+  .animate-gentle-float {
+    animation: none;
+  }
+}
